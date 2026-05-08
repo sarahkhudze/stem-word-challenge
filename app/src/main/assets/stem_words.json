@@ -1,0 +1,50 @@
+{
+  "science": [
+    {"word": "atom", "hint": "Basic unit of matter"},
+    {"word": "gravity", "hint": "Force that pulls objects toward Earth"},
+    {"word": "molecule", "hint": "Two or more atoms bonded together"},
+    {"word": "photosynthesis", "hint": "Process plants use to make food"},
+    {"word": "volcano", "hint": "Mountain that erupts molten rock"},
+    {"word": "cell", "hint": "Basic unit of life"},
+    {"word": "enzyme", "hint": "Protein that speeds up reactions"},
+    {"word": "bacteria", "hint": "Single-celled microorganism"},
+    {"word": "nucleus", "hint": "Control center of a cell"},
+    {"word": "electron", "hint": "Negatively charged particle"}
+  ],
+  "technology": [
+    {"word": "algorithm", "hint": "Step-by-step procedure for calculations"},
+    {"word": "database", "hint": "Structured collection of data"},
+    {"word": "cloud", "hint": "Internet-based computing services"},
+    {"word": "cybersecurity", "hint": "Protection of computer systems"},
+    {"word": "app", "hint": "Application software"},
+    {"word": "software", "hint": "Computer programs"},
+    {"word": "hardware", "hint": "Physical computer components"},
+    {"word": "internet", "hint": "Global network of computers"},
+    {"word": "programming", "hint": "Writing code for computers"},
+    {"word": "debugging", "hint": "Finding and fixing errors"}
+  ],
+  "engineering": [
+    {"word": "circuit", "hint": "Path for electric current"},
+    {"word": "sensor", "hint": "Device that detects changes"},
+    {"word": "robot", "hint": "Automated mechanical device"},
+    {"word": "turbine", "hint": "Rotating machine for energy conversion"},
+    {"word": "drone", "hint": "Unmanned flying vehicle"},
+    {"word": "battery", "hint": "Device storing electrical energy"},
+    {"word": "bridge", "hint": "Structure spanning obstacles"},
+    {"word": "satellite", "hint": "Object orbiting Earth"},
+    {"word": "microchip", "hint": "Small electronic circuit"},
+    {"word": "antenna", "hint": "Device for transmitting signals"}
+  ],
+  "mathematics": [
+    {"word": "matrix", "hint": "Rectangular array of numbers"},
+    {"word": "vector", "hint": "Quantity with magnitude and direction"},
+    {"word": "calculus", "hint": "Branch of mathematics dealing with rates"},
+    {"word": "probability", "hint": "Likelihood of events"},
+    {"word": "geometry", "hint": "Study of shapes and sizes"},
+    {"word": "equation", "hint": "Mathematical statement of equality"},
+    {"word": "function", "hint": "Relation between inputs and outputs"},
+    {"word": "theorem", "hint": "Mathematical statement proven true"},
+    {"word": "variable", "hint": "Symbol representing unknown value"},
+    {"word": "derivative", "hint": "Rate of change of function"}
+  ]
+}
